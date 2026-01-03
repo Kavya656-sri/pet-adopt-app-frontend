@@ -1,0 +1,208 @@
+/* ---------- GLOBAL ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background-color: #fffaf5;
+  color: #333;
+}
+
+/* ---------- NAVBAR ---------- */
+.navbar {
+  background: #ffffff;
+  padding: 15px 40px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #ff7a18;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #000;
+}
+
+.nav-links a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: #555;
+  font-weight: 500;
+}
+
+.nav-btn {
+  background: #ff7a18;
+  color: #fff !important;
+  padding: 8px 18px;
+  border-radius: 20px;
+}
+
+/* ---------- HERO ---------- */
+.hero {
+  background: linear-gradient(
+      rgba(255, 122, 24, 0.9),
+      rgba(255, 122, 24, 0.9)
+    ),
+    url("https://images.unsplash.com/photo-1548199973-03cce0bbc87b");
+  background-size: cover;
+  padding: 90px 60px;
+  color: #fff;
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.badge {
+  background: rgba(255,255,255,0.2);
+  padding: 6px 14px;
+  border-radius: 20px;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  margin-bottom: 30px;
+}
+
+.hero-buttons .btn {
+  padding: 12px 22px;
+  border-radius: 25px;
+  text-decoration: none;
+  margin-right: 15px;
+  font-weight: 600;
+}
+
+.btn.green {
+  background: #2ecc71;
+  color: #fff;
+}
+
+.btn.orange {
+  background: #ff7a18;
+  color: #fff;
+}
+
+.btn.outline {
+  border: 2px solid #ff7a18;
+  background: transparent;
+  color: #ff7a18;
+}
+
+/* ---------- STATS ---------- */
+.stats {
+  display: flex;
+  justify-content: space-around;
+  padding: 40px;
+  background: #fff;
+}
+
+.stat-card h2 {
+  color: #ff7a18;
+  font-size: 32px;
+}
+
+/* ---------- PET GRID ---------- */
+.pets-page {
+  padding: 50px;
+}
+
+.pet-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+/* ---------- PET CARD ---------- */
+.pet-card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.pet-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.pet-type {
+  position: absolute;
+  margin: 12px;
+  background: #2ecc71;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 14px;
+  font-size: 12px;
+}
+
+.pet-info {
+  padding: 18px;
+}
+
+/* ---------- AUTH & FORMS ---------- */
+.auth, .add-pet, .pet-details {
+  display: flex;
+  justify-content: center;
+  padding: 60px;
+}
+
+.auth-form, .add-pet-form, .details-card {
+  background: #fff;
+  padding: 35px;
+  border-radius: 20px;
+  width: 420px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+}
+
+/* ---------- FOOTER ---------- */
+.footer {
+  background: #fff;
+  padding: 50px;
+  border-top: 1px solid #eee;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.footer a {
+  color: #555;
+  text-decoration: none;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 14px;
+  color: #888;
+}
